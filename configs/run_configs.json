@@ -1,0 +1,302 @@
+{
+  "source": "Notebook revisi S03–S04; resep kode, bukan audit ulang args tiap checkpoint",
+  "token": "504d084b463363e74e65",
+  "runs": {
+    "R01": {
+      "kind": "yolo",
+      "arch": "yolov8n.pt",
+      "imgsz": 640,
+      "aug": {
+        "fliplr": 0.5,
+        "flipud": 0.5,
+        "scale": 0.5,
+        "translate": 0.1,
+        "hsv": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "owner": "Wahyu",
+      "desc": "YOLOv8n 640 geometris (kontrol)",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 16,
+      "lr0": 0.001429
+    },
+    "R02": {
+      "kind": "yolo",
+      "arch": "yolov8s.pt",
+      "imgsz": 640,
+      "aug": {
+        "fliplr": 0.5,
+        "flipud": 0.5,
+        "scale": 0.5,
+        "translate": 0.1,
+        "hsv": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "owner": "Wahyu",
+      "desc": "YOLOv8s 640",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 16,
+      "lr0": 0.001429
+    },
+    "R03": {
+      "kind": "frcnn",
+      "arch": "mnv3",
+      "tbl": 6,
+      "imgsz": 640,
+      "aug": {
+        "fliplr": 0.5,
+        "flipud": 0.5,
+        "scale": 0.5,
+        "translate": 0.1,
+        "hsv": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "batch": 16,
+      "accum": 1,
+      "lr": 0.0002,
+      "owner": "Reva",
+      "desc": "FRCNN-MNv3-FPN full (kontrol)",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 16,
+      "lr0": 0.0002
+    },
+    "R04": {
+      "kind": "frcnn",
+      "arch": "r50",
+      "tbl": 5,
+      "imgsz": 640,
+      "aug": {
+        "fliplr": 0.5,
+        "flipud": 0.5,
+        "scale": 0.5,
+        "translate": 0.1,
+        "hsv": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "batch": 8,
+      "accum": 2,
+      "lr": 0.0002,
+      "owner": "Reva",
+      "desc": "FRCNN-R50-FPN full (baseline)",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 8,
+      "lr0": 0.0002
+    },
+    "R05": {
+      "kind": "yolo",
+      "arch": "yolov8n.pt",
+      "imgsz": 416,
+      "aug": {
+        "fliplr": 0.5,
+        "flipud": 0.5,
+        "scale": 0.5,
+        "translate": 0.1,
+        "hsv": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "owner": "Adytta",
+      "desc": "YOLOv8n 416",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 16,
+      "lr0": 0.001429
+    },
+    "R06": {
+      "kind": "yolo",
+      "arch": "yolov8n.pt",
+      "imgsz": 800,
+      "aug": {
+        "fliplr": 0.5,
+        "flipud": 0.5,
+        "scale": 0.5,
+        "translate": 0.1,
+        "hsv": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "owner": "Adytta",
+      "desc": "YOLOv8n 800",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 16,
+      "lr0": 0.001429
+    },
+    "R07": {
+      "kind": "frcnn",
+      "arch": "mnv3",
+      "tbl": 0,
+      "imgsz": 640,
+      "aug": {
+        "fliplr": 0.5,
+        "flipud": 0.5,
+        "scale": 0.5,
+        "translate": 0.1,
+        "hsv": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "batch": 16,
+      "accum": 1,
+      "lr": 0.0002,
+      "owner": "Reva",
+      "desc": "FRCNN-MNv3 frozen",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 16,
+      "lr0": 0.0002
+    },
+    "R08": {
+      "kind": "frcnn",
+      "arch": "mnv3",
+      "tbl": 3,
+      "imgsz": 640,
+      "aug": {
+        "fliplr": 0.5,
+        "flipud": 0.5,
+        "scale": 0.5,
+        "translate": 0.1,
+        "hsv": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "batch": 16,
+      "accum": 1,
+      "lr": 0.0002,
+      "owner": "Reva",
+      "desc": "FRCNN-MNv3 partial",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 16,
+      "lr0": 0.0002
+    },
+    "R09": {
+      "kind": "yolo",
+      "arch": "yolov8n.pt",
+      "imgsz": 640,
+      "aug": {
+        "fliplr": 0.0,
+        "flipud": 0.0,
+        "scale": 0.0,
+        "translate": 0.0,
+        "hsv": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "owner": "Martha",
+      "desc": "YOLOv8n tanpa augmentasi",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 16,
+      "lr0": 0.001429
+    },
+    "R10": {
+      "kind": "yolo",
+      "arch": "yolov8n.pt",
+      "imgsz": 640,
+      "aug": {
+        "fliplr": 0.5,
+        "flipud": 0.5,
+        "scale": 0.5,
+        "translate": 0.1,
+        "hsv": [
+          0.05,
+          0.9,
+          0.6
+        ]
+      },
+      "owner": "Martha",
+      "desc": "YOLOv8n geometris + HSV kuat",
+      "epochs": 50,
+      "patience": 10,
+      "optimizer": "AdamW",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "batch_size": 16,
+      "lr0": 0.001429
+    }
+  }
+}

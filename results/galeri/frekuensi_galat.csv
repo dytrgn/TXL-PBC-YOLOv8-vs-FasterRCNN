@@ -1,0 +1,6 @@
+tipe,kelas,lainnya (cek artefak manual),salah kelas,sel bertumpuk,tepi buram,All
+FN,RBC,16,0,43,12,71
+FN,platelet,2,1,0,0,3
+FP,RBC,73,1,44,31,149
+FP,WBC,2,0,0,0,2
+All,,93,2,87,43,225

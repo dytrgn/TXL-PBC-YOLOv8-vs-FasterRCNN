@@ -1,0 +1,16 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pt
+*.pth
+*.onnx
+data/
+dataset/
+TXL-PBC/
+.env
+.DS_Store
+
+*.zip
+*.pkl
+*.safetensors
+/content/
+.DS_Store

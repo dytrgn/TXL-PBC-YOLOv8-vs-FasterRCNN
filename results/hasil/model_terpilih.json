@@ -1,0 +1,4 @@
+{
+  "run": "R01",
+  "syarat": "CPU median <200 ms, mAP val_bersih terbesar; seri: ID run"
+}
